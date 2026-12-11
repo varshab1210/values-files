@@ -3,3 +3,7 @@ global:
   compatibility:
     openshift:
       adaptSecurityContext: auto
+image:
+  registry: registry-1.docker.io
+  repository: bitnami/nginx
+  tag: latest
